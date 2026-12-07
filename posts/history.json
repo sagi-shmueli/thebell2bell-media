@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 723.14001,
+  "title": "SPY hovers at the 719 double-top target, under 750",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 647.5999755859375,
+  "title": "QQQ pinned under the 661 neckline with 4 lower highs",
+  "trade": {
+   "direction": "short",
+   "entry": 639.0,
+   "stop": 661.0,
+   "target": 609.0,
+   "rr": 1.36
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "TSLA",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 360.805,
+  "title": "TSLA down 12% in a day, now testing 341-357 support",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "NVDA",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 129.095,
+  "title": "NVDA sinks to 129 on filing delay; support 122.76-126",
+  "trade": {
+   "direction": "long",
+   "entry": 131.0,
+   "stop": 120.9,
+   "target": 146.0,
+   "rr": 1.49
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 226.24,
+  "title": "ADBE into Dec 9 earnings sits in the 223-228 zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 46541.98,
+  "title": "BTC bounces from RSI 23; 54.5k is the lid, 40-41k the floor",
+  "trade": null
+ }
+]
