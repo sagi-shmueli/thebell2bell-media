@@ -150,5 +150,85 @@
   "price": 1450.01422,
   "title": "ETH 1,438 oversold in falling channel; 1,519 lid overhead",
   "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 720.09,
+  "title": "SPY presses triangle floor at 718.65 before the Fed",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 645.344970703125,
+  "title": "QQQ rebounds, but the double top is not yet resolved",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "CRWD",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 261.5299987792969,
+  "title": "CRWD jumps into the 269.74-280.92 resistance zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "CMCSA",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 26.93000030517578,
+  "title": "CMCSA double bottom confirmed, 27.07-27.47 is next lid",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 218.5399932861328,
+  "title": "ADBE sits on 212-218 support into Dec 9 earnings",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "MSTR",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 61.56010055541992,
+  "title": "MSTR down 51% in 20 days, RSI 24, at 59.85-62.23",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 46204.674476688684,
+  "title": "BTC washed out at 46,234, 43k support is next",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1408.9190144025044,
+  "title": "ETH slides to 1,409, support 1,321-1,336 below",
+  "trade": null
  }
 ]
