@@ -70,5 +70,85 @@
   "price": 46541.98,
   "title": "BTC bounces from RSI 23; 54.5k is the lid, 40-41k the floor",
   "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 721.14,
+  "title": "SPY at 721.14 near double-top target 719.10, floor 715.75",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 644.1599731445312,
+  "title": "QQQ 644.16 mid-range, lower highs cap rallies below 675.24",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "TSLA",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 368.12,
+  "title": "TSLA gaps through wedge floor; 341.26-357.12 support next",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "MOD",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 189.05999755859375,
+  "title": "MOD +32.6% on Samsung report; resistance 192.05-200.33 up",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 214.91,
+  "title": "ADBE into Dec 9 print inside 212.09-218.24 zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "SHOP",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 147.02,
+  "title": "SHOP breaks falling channel, tests 148.16-152.56 resistance",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 47654.95,
+  "title": "BTC 47,111 oversold after nine red weeks, floor near 40.3k",
+  "trade": null
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "2026-12-07-evening",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1450.01422,
+  "title": "ETH 1,438 oversold in falling channel; 1,519 lid overhead",
+  "trade": null
  }
 ]
