@@ -1,0 +1,298 @@
+{
+ "slot": "2026-12-09-morning",
+ "session": "morning",
+ "post_at": "2026-12-09T08:00:00-05:00",
+ "files": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg"
+ ],
+ "caption": "\n\nEducational chart analysis, not financial advice. Do your own research; trading involves risk of loss.",
+ "ideas": [
+  {
+   "symbol": "SPY",
+   "crypto": false,
+   "price": 724.36,
+   "title": "SPY coils in a triangle after hitting its double-top target",
+   "follow_up": false,
+   "bias": "WATCH",
+   "daily_patterns": [
+    {
+     "id": "SPY-D1",
+     "name": "Symmetrical triangle",
+     "bias": "neutral",
+     "status": "forming",
+     "quality": 0.7,
+     "summary": "Symmetrical triangle over 20 bars (2+2 touches); upper line now 737.56, lower 718.65; forming",
+     "levels": {
+      "upper": 737.5598,
+      "lower": 718.65,
+      "height": 102.4877
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SPY-D2",
+     "name": "Double top",
+     "bias": "bear",
+     "status": "target hit",
+     "quality": 0.77,
+     "summary": "Double top at 774.44/775.64, neckline 750.36, confirmed; measured target 725.08",
+     "levels": {
+      "neckline": 750.36,
+      "peak": 775.64
+     },
+     "target": 725.08,
+     "invalidation": 779.368
+    },
+    {
+     "id": "SPY-D4",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.9,
+     "summary": "Support \u2192 resistance zone 747.74\u2013752.22, 2 touches, 1.9 ATR away",
+     "levels": {
+      "low": 747.736,
+      "high": 752.224,
+      "dist_atr": 1.8811
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "SPY-W1",
+     "name": "Price inside zone",
+     "bias": "neutral",
+     "status": "testing",
+     "quality": 0.73,
+     "summary": "Price inside zone 713.15\u2013732.53, 2 touches, 0.0 ATR away",
+     "levels": {
+      "low": 713.1542,
+      "high": 732.5258,
+      "dist_atr": 0.0
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SPY-W2",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 1.0,
+     "summary": "Support zone 683.32\u2013701.27, 3 touches, 1.0 ATR away",
+     "levels": {
+      "low": 683.3242,
+      "high": 701.2658,
+      "dist_atr": 1.0112
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "QQQ",
+   "crypto": false,
+   "price": 649.72998046875,
+   "title": "QQQ rolls over under resistance; double top still forming",
+   "follow_up": false,
+   "bias": "SHORT BIAS",
+   "daily_patterns": [
+    {
+     "id": "QQQ-D1",
+     "name": "Double top",
+     "bias": "bear",
+     "status": "forming",
+     "quality": 0.68,
+     "summary": "Double top at 676.49/675.47, neckline 606.23, not confirmed; measured target 535.97",
+     "levels": {
+      "neckline": 606.23,
+      "peak": 676.49
+     },
+     "target": 535.97,
+     "invalidation": 681.7647
+    },
+    {
+     "id": "QQQ-D2",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.79,
+     "summary": "Resistance zone 672.83\u2013679.13, 2 touches, 1.3 ATR away",
+     "levels": {
+      "low": 672.8326,
+      "high": 679.1274,
+      "dist_atr": 1.314
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "QQQ-D4",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.66,
+     "summary": "Support zone 603.59\u2013608.87, 1 touches, 2.3 ATR away",
+     "levels": {
+      "low": 603.5926,
+      "high": 608.8673,
+      "dist_atr": 2.3241
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "QQQ-W2",
+     "name": "Resistance \u2192 support",
+     "bias": "neutral",
+     "status": "reclaimed",
+     "quality": 1.0,
+     "summary": "Resistance \u2192 support zone 624.29\u2013641.93, 3 touches, 0.2 ATR away",
+     "levels": {
+      "low": 624.2865,
+      "high": 641.9336,
+      "dist_atr": 0.2375
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "QQQ-W3",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.95,
+     "summary": "Support \u2192 resistance zone 681.45\u2013704.92, 2 touches, 1.0 ATR away",
+     "levels": {
+      "low": 681.4464,
+      "high": 704.9235,
+      "dist_atr": 0.9663
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  }
+ ],
+ "analyst": "claude",
+ "analyst_usage": {
+  "input_tokens": 43900,
+  "output_tokens": 8319,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.171,
+  "model": "claude-sonnet-5-5"
+ },
+ "created_at": "2026-12-09T12:22:15.908736+00:00",
+ "shortlist": [
+  {
+   "symbol": "SPY",
+   "score": 1.5,
+   "reasons": [
+    "Double top (target hit)"
+   ]
+  },
+  {
+   "symbol": "QQQ",
+   "score": 1.41,
+   "reasons": [
+    "Double top (forming)"
+   ]
+  },
+  {
+   "symbol": "COGT",
+   "score": 7.29,
+   "reasons": [
+    "big move -31.9% (3.0x ATR)",
+    "volume 7.1x 20-day avg",
+    "Double bottom (confirmed)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "score": 0.6,
+   "reasons": [
+    "at support \u2192 resistance"
+   ]
+  },
+  {
+   "symbol": "SPCX",
+   "score": 2.17,
+   "reasons": [
+    "at price inside zone",
+    "live move -2.2%"
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "score": 4.07,
+   "reasons": [
+    "big move +4.0% (1.2x ATR)",
+    "Double top (confirmed)",
+    "at support \u2192 resistance",
+    "live move -2.5%"
+   ]
+  },
+  {
+   "symbol": "CMCSA",
+   "score": 5.67,
+   "reasons": [
+    "big move +8.5% (2.8x ATR)",
+    "volume 2.0x 20-day avg",
+    "Higher lows (active)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "ADBE",
+   "score": 3.98,
+   "reasons": [
+    "Lower highs (active)",
+    "at support",
+    "earnings 2026-12-09"
+   ]
+  },
+  {
+   "symbol": "PANW",
+   "score": 3.74,
+   "reasons": [
+    "Double bottom (confirmed)",
+    "at resistance",
+    "live move -2.4%"
+   ]
+  },
+  {
+   "symbol": "ETH",
+   "score": 1.35,
+   "reasons": [
+    "Falling channel (forming)"
+   ]
+  },
+  {
+   "symbol": "BTC",
+   "score": 0.41,
+   "reasons": []
+  }
+ ],
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-09-morning/01.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-09-morning/02.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-09-morning/03.jpg"
+ ],
+ "status": "pending",
+ "issue": 22
+}
