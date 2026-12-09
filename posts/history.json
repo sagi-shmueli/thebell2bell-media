@@ -316,5 +316,25 @@
   "price": 1433.07,
   "title": "ETH slides inside a falling channel, RSI 28",
   "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 724.36,
+  "title": "SPY coils in a triangle after hitting its double-top target",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 649.72998046875,
+  "title": "QQQ rolls over under resistance; double top still forming",
+  "trade": null
  }
 ]
