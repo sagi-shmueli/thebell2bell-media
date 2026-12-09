@@ -834,5 +834,6 @@
   "permalink": "https://www.instagram.com/p/DgtPgvKjWCX/",
   "timestamp": "2026-12-09T00:00:43+0000"
  },
- "published_at": "2026-12-09T00:00:49.091928+00:00"
+ "published_at": "2026-12-09T00:00:49.091928+00:00",
+ "reel_error": "reel upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
 }
