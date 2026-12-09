@@ -230,5 +230,91 @@
   "price": 1408.9190144025044,
   "title": "ETH slides to 1,409, support 1,321-1,336 below",
   "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 724.36,
+  "title": "SPY coils in a triangle at its double-top target",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 649.72998046875,
+  "title": "QQQ bounces into resistance under a double top",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "COGT",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 26.200000762939453,
+  "title": "COGT gaps down 32% on FDA delay, tests 24.35-26.78",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "CMCSA",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 27.309999465942383,
+  "title": "CMCSA breaks its rising channel on a Wolfe upgrade",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 220.58,
+  "title": "ADBE reports Dec 9 inside a falling channel",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "JPM",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 311.53,
+  "title": "JPM sits on the floor of a descending triangle",
+  "trade": {
+   "direction": "short",
+   "entry": 310.0,
+   "stop": 325.0,
+   "target": 290.09,
+   "rr": 1.33
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "COUNTER-TREND LONG",
+  "price": 47419.36,
+  "title": "BTC oversold at 47,434 under 54,574-57,793",
+  "trade": null
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08-evening",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "COUNTER-TREND LONG",
+  "price": 1433.07,
+  "title": "ETH slides inside a falling channel, RSI 28",
+  "trade": null
  }
 ]
