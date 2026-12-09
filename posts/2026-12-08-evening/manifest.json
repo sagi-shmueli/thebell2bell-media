@@ -835,5 +835,10 @@
   "timestamp": "2026-12-09T00:00:43+0000"
  },
  "published_at": "2026-12-09T00:00:49.091928+00:00",
- "reel_error": "reel upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+ "reel_error": "reel upload failed: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+ "reel": {
+  "media_id": "18162473698511909",
+  "permalink": "https://www.instagram.com/reel/Dgt10o-BR0O/",
+  "timestamp": "2026-12-09T05:36:33+0000"
+ }
 }
