@@ -887,6 +887,12 @@
   "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-10-morning/08.jpg",
   "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-10-morning/09.jpg"
  ],
- "status": "pending",
- "issue": 24
+ "status": "published",
+ "issue": 24,
+ "published": {
+  "media_id": "18037824470909563",
+  "permalink": "https://www.instagram.com/p/DgxNkxNDbQi/",
+  "timestamp": "2026-12-10T13:00:46+0000"
+ },
+ "published_at": "2026-12-10T13:00:50.709304+00:00"
 }
