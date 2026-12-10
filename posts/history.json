@@ -406,5 +406,81 @@
   "price": 1504.61,
   "title": "ETH presses channel top 1,498 under 1,519-1,620 supply",
   "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 724.75,
+  "title": "SPY at triangle floor 721.55 after double-top target hit",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 653.6900024414062,
+  "title": "QQQ 647.77 below 672.87-679.09 supply, double top forming",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "CHWY",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 26.3799991607666,
+  "title": "CHWY gaps through range to 26.22, tests 27.06-27.44 cap",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 208.1,
+  "title": "ADBE 194.37 breaks wedge as 2027 outlook weighs",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "AVAV",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 140.0500030517578,
+  "title": "AVAV 139.00 holds 136.91-139.83 after 34% earnings gap",
+  "trade": {
+   "direction": "long",
+   "entry": 139.0,
+   "stop": 128.0,
+   "target": 153.86,
+   "rr": 1.35
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 48166.4,
+  "title": "BTC 48,206 stays under 54,576-57,791 broken support",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1471.51,
+  "title": "ETH 1,471.70 trades below 1,586-1,624 broken support",
+  "trade": null
  }
 ]
