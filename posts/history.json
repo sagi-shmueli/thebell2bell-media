@@ -336,5 +336,75 @@
   "price": 649.72998046875,
   "title": "QQQ rolls over under resistance; double top still forming",
   "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 724.75,
+  "title": "SPY pinned at the 725.08 double-top target in a triangle",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 653.6900024414062,
+  "title": "QQQ bounces 0.6% but stays under 672.87-679.09 resistance",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "CHWY",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 26.3799991607666,
+  "title": "CHWY breaks its range on a record day, eyes 27.06-27.44",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 739.0800170898438,
+  "title": "MU jumps 11% on buyback unlock, stalls under 750-784 supply",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 208.1,
+  "title": "ADBE: weak FY27 guide, wedge breakdown, tests 205.31-207.99",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 50223.6,
+  "title": "BTC bounces to 50,307, 54,568-57,798 broken support looms",
+  "trade": null
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09-evening",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1504.61,
+  "title": "ETH presses channel top 1,498 under 1,519-1,620 supply",
+  "trade": null
  }
 ]
