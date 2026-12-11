@@ -562,5 +562,91 @@
   "price": 1452.47,
   "title": "ETH presses channel top 1,469 under 1,519-1,620",
   "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 703.5,
+  "title": "SPY: triangle broken, 685-689 support is the next test",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 632.5999755859375,
+  "title": "QQQ stuck under 672-679 as 604-609 support looms",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "NVDA",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 125.57,
+  "title": "NVDA tests the 122.93-126.07 zone after a 28% slide",
+  "trade": {
+   "direction": "long",
+   "entry": 127.0,
+   "stop": 119.0,
+   "target": 146.0,
+   "rr": 2.38
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 709.77001953125,
+  "title": "MU rebounds toward 750-784 supply; 640-663 is the floor",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "COST",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 1066.32,
+  "title": "COST sits on the 1,068 double-top neckline after earnings",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "JPM",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 303.18,
+  "title": "JPM tests the 302-304 zone after a double-top breakdown",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 46898.23216,
+  "title": "BTC trades near 46.9k; 40.3-41.4k support is below",
+  "trade": null
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1455.43,
+  "title": "ETH presses the 1,487 channel top inside a falling channel",
+  "trade": null
  }
 ]
