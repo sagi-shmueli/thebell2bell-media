@@ -482,5 +482,85 @@
   "price": 1471.51,
   "title": "ETH 1,471.70 trades below 1,586-1,624 broken support",
   "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 703.5,
+  "title": "SPY loses triangle; 684.77-688.73 support is next",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 632.5999755859375,
+  "title": "QQQ on weekly zone; 606.23 neckline decides",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "ADBE",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 204.02,
+  "title": "ADBE beat, weak guide; wedge floor 202.52 in play",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "NVDA",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 125.57,
+  "title": "NVDA -30% in a month, now inside 122.93-126.07",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "COST",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 1066.32,
+  "title": "COST on neckline 1,067.92 into earnings reaction",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "JPM",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 303.18,
+  "title": "JPM tests 301.87-304.17 after neckline break",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 47152.73,
+  "title": "BTC below 54.6k-57.8k; 40.3k-41.4k support below",
+  "trade": null
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10-evening",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1452.47,
+  "title": "ETH presses channel top 1,469 under 1,519-1,620",
+  "trade": null
  }
 ]
