@@ -834,6 +834,38 @@
   "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-18-morning/story-08.jpg",
   "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-18-morning/story-09.jpg"
  ],
- "status": "pending",
- "issue": 37
+ "status": "published",
+ "issue": 37,
+ "published": {
+  "stories": [
+   {
+    "media_id": "18109226987456539"
+   },
+   {
+    "media_id": "18356605897283138"
+   },
+   {
+    "media_id": "17984431649918330"
+   },
+   {
+    "media_id": "18185315722452436"
+   },
+   {
+    "media_id": "18154575544576965"
+   },
+   {
+    "media_id": "17933396877181741"
+   },
+   {
+    "media_id": "18404493058163274"
+   },
+   {
+    "media_id": "17876698881648853"
+   },
+   {
+    "media_id": "18349316374287312"
+   }
+  ]
+ },
+ "published_at": "2026-12-18T13:02:42.946109+00:00"
 }
