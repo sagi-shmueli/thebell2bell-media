@@ -648,5 +648,75 @@
   "price": 1455.43,
   "title": "ETH presses the 1,487 channel top inside a falling channel",
   "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 719.14,
+  "title": "SPY bounces off the 719 double-top target",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 667.3900146484375,
+  "title": "QQQ stalls under 672.77-679.19 after triangle breakout",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "WOLF",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 29.579999923706055,
+  "title": "WOLF gaps 37% on Micron deal, stalls at 28.15-30.08",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 859.8099975585938,
+  "title": "MU beats but fades: 750.63-784.18 is the line",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "NKE",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 34.01,
+  "title": "NKE misses, trades under 35.36 neckline toward 31.79",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 44497.22532856492,
+  "title": "BTC sits above 42,826-43,259 support, RSI 29",
+  "trade": null
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1439.998793414286,
+  "title": "ETH bounces 5.9% but stays under falling averages",
+  "trade": null
  }
 ]
