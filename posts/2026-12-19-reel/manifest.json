@@ -114,6 +114,12 @@
  "symbols": [],
  "usage": null,
  "created_at": "2026-12-19T12:22:24.308047+00:00",
- "status": "pending",
- "issue": 41
+ "status": "published",
+ "issue": 41,
+ "published": {
+  "media_id": "18365574562221646",
+  "permalink": "https://www.instagram.com/reel/DhIYqVrqFby/",
+  "timestamp": "2026-12-19T13:00:54+0000"
+ },
+ "published_at": "2026-12-19T13:01:01.748240+00:00"
 }
