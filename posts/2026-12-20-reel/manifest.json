@@ -99,6 +99,12 @@
  "symbols": [],
  "usage": null,
  "created_at": "2026-12-20T12:22:39.194622+00:00",
- "status": "pending",
- "issue": 42
+ "status": "published",
+ "issue": 42,
+ "published": {
+  "media_id": "18112243754206781",
+  "permalink": "https://www.instagram.com/reel/DhK9gHQh7IK/",
+  "timestamp": "2026-12-20T13:01:26+0000"
+ },
+ "published_at": "2026-12-20T13:01:36.380179+00:00"
 }
