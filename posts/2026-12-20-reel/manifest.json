@@ -1,0 +1,104 @@
+{
+ "slot": "2026-12-20-reel",
+ "session": "reel",
+ "kind": "scripted",
+ "note": "Evergreen: RSI under 30",
+ "post_at": "2026-12-20T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "RSI under 30 does not mean buy. It means this.",
+ "caption": "RSI under 30 doesn't mean buy. It means selling has been strong. In a downtrend RSI can stay under 30 for weeks. The signal is the turn: RSI back above 30 and a higher low on price. Save it for the next dip. Do you use RSI?\n\nNot financial advice.\n\n#RSI #technicalanalysis #trading #stocks #indicators",
+ "script": {
+  "hook": "RSI under 30 does not mean buy. It means this.",
+  "scenes": [
+   {
+    "say": "RSI under thirty doesn't mean buy. It only means the selling has been strong and fast. That's all it tells you.",
+    "title": "",
+    "visual": "diagram",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "diagram": "oversold_trend",
+    "draw": [
+     "os1"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "In a real downtrend, RSI can sit under thirty for weeks while price keeps falling. Buying every dip under thirty is how accounts bleed.",
+    "title": "Oversold can stay oversold",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [
+     "os2",
+     "os3"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "What you want is the turn. RSI climbs back above thirty, and price makes a higher low.",
+    "title": "Wait for the turn",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [
+     "turn"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Oversold is a condition, not a signal. The signal is the turn. Follow for one thirty-second chart lesson like this every week.",
+    "title": "The rule",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "RSI under 30",
+    "card_lines": [
+     "- Alone: not a signal",
+     "+ Back above 30 + a higher low",
+     "> Then plan the trade"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "RSI under 30 doesn't mean buy. It means selling has been strong. In a downtrend RSI can stay under 30 for weeks. The signal is the turn: RSI back above 30 and a higher low on price. Save it for the next dip. Do you use RSI?",
+  "hashtags": [
+   "RSI",
+   "technicalanalysis",
+   "trading",
+   "stocks",
+   "indicators"
+  ]
+ },
+ "source": "scripted",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-20-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-20-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-20-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 33.0,
+  "scenes": 4,
+  "words": 84,
+  "mb": 2.4
+ },
+ "symbols": [],
+ "usage": null,
+ "created_at": "2026-12-20T12:22:39.194622+00:00",
+ "status": "pending",
+ "issue": 42
+}
