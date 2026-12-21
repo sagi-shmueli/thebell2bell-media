@@ -1,0 +1,118 @@
+{
+ "slot": "2026-12-21-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-21T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "ANT is sitting on the one level that decides this week",
+ "caption": "ANT is sitting on the one level that decides this week. The level: 73.85. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?\n\nNot financial advice.\n\n#stocks #trading #technicalanalysis #ant",
+ "script": {
+  "hook": "ANT is sitting on the one level that decides this week",
+  "scenes": [
+   {
+    "say": "ANT is sitting on the one level that decides this week. ANT closed at 155, below its fifty-day average.",
+    "title": "",
+    "visual": "chart",
+    "symbol": "ANT",
+    "bars": 90,
+    "sma": [
+     50
+    ],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "The level that matters is 73.85. That's where buyers stepped in last time.",
+    "title": "The level: 73.85",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 73.85,
+      "up": true,
+      "extend": false,
+      "label": "The level",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Hold it, and the next test is 156. Lose it on a daily close, and the picture changes.",
+    "title": "Above: 156",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 155.99,
+      "up": true,
+      "extend": false,
+      "label": "Next",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "That's the whole plan. One chart, one level. Follow, and I'll show you how it played out.",
+    "title": "The plan",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "ANT",
+    "card_lines": [
+     "+ Above 73.85: buyers in control",
+     "- Below 73.85: step aside",
+     "> Next resistance 156"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "ANT is sitting on the one level that decides this week. The level: 73.85. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?",
+  "hashtags": [
+   "stocks",
+   "trading",
+   "technicalanalysis",
+   "ant"
+  ]
+ },
+ "source": "fallback",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-21-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-21-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-21-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 27.9,
+  "scenes": 4,
+  "words": 67,
+  "mb": 2.0
+ },
+ "symbols": [
+  "ANT"
+ ],
+ "usage": null,
+ "created_at": "2026-12-21T12:23:32.092915+00:00",
+ "status": "held",
+ "issue": 44
+}
