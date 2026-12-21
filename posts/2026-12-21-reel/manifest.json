@@ -6,7 +6,7 @@
  "post_at": "2026-12-21T08:00:00-05:00",
  "trading_day": true,
  "hook": "ANT is sitting on the one level that decides this week",
- "caption": "ANT is sitting on the one level that decides this week. The level: 73.85. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?\n\nNot financial advice.\n\n#stocks #trading #technicalanalysis #ant",
+ "caption": "ANT is sitting on the one level that decides this week. The level: 134. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?\n\nNot financial advice.\n\n#stocks #trading #technicalanalysis #ant",
  "script": {
   "hook": "ANT is sitting on the one level that decides this week",
   "scenes": [
@@ -27,8 +27,8 @@
     "grid_symbols": []
    },
    {
-    "say": "The level that matters is 73.85. That's where buyers stepped in last time.",
-    "title": "The level: 73.85",
+    "say": "The level that matters is 134. That's where buyers stepped in last time.",
+    "title": "The level: 134",
     "visual": "same",
     "bars": 90,
     "sma": [],
@@ -36,7 +36,7 @@
     "overlays": [
      {
       "type": "level",
-      "price": 73.85,
+      "price": 133.9,
       "up": true,
       "extend": false,
       "label": "The level",
@@ -81,14 +81,14 @@
     "draw": [],
     "card_title": "ANT",
     "card_lines": [
-     "+ Above 73.85: buyers in control",
-     "- Below 73.85: step aside",
+     "+ Above 134: buyers in control",
+     "- Below 134: step aside",
      "> Next resistance 156"
     ],
     "grid_symbols": []
    }
   ],
-  "caption": "ANT is sitting on the one level that decides this week. The level: 73.85. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?",
+  "caption": "ANT is sitting on the one level that decides this week. The level: 134. Above it, 156 is next. Below it, step aside. Where do you think ANT closes this week?",
   "hashtags": [
    "stocks",
    "trading",
@@ -103,7 +103,7 @@
   "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-21-reel/cover.jpg"
  ],
  "info": {
-  "seconds": 27.9,
+  "seconds": 27.4,
   "scenes": 4,
   "words": 67,
   "mb": 2.0
@@ -111,8 +111,15 @@
  "symbols": [
   "ANT"
  ],
- "usage": null,
- "created_at": "2026-12-21T12:23:32.092915+00:00",
+ "usage": {
+  "input_tokens": 28517,
+  "output_tokens": 3707,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.0941
+ },
+ "created_at": "2026-12-21T13:06:43.816425+00:00",
  "status": "held",
- "issue": 44
+ "issue": 47
 }
