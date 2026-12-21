@@ -718,5 +718,81 @@
   "price": 1439.998793414286,
   "title": "ETH bounces 5.9% but stays under falling averages",
   "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 727.39,
+  "title": "SPY bounce faces the 750.36 double-top neckline",
+  "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 677.9000244140625,
+  "title": "QQQ at 679.7 presses the top of the 672.80-679.16 zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "SPCX",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 154.0,
+  "title": "SPCX 154.27 tests 153.89-159.24 ahead of Starship attempt",
+  "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "TSLA",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 393.33,
+  "title": "TSLA 399.84 holds reclaimed zone, faces 401.63-417.00 supply",
+  "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "GM",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 85.1,
+  "title": "GM 85.70 coils under the 85.97 triangle ceiling, target 94.07",
+  "trade": {
+   "direction": "long",
+   "entry": 86.1,
+   "stop": 80.4,
+   "target": 94.07,
+   "rr": 1.4
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 45024.32,
+  "title": "BTC 45,036 coils inside a 43,297-46,846 triangle",
+  "trade": null
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1486.25,
+  "title": "ETH 1,488 stuck below 1,522-1,554 resistance",
+  "trade": null
  }
 ]
