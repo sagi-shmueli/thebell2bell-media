@@ -794,5 +794,75 @@
   "price": 1486.25,
   "title": "ETH 1,488 stuck below 1,522-1,554 resistance",
   "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 731.48,
+  "title": "SPY sits under the 741.32 neckline after a four-day run",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 677.989990234375,
+  "title": "QQQ slips to 669.42, under the 672.90-679.06 zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "ASTS",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 32.83000183105469,
+  "title": "ASTS holds the 31.35 neckline after carrier-deal surge",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "AMD",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 504.94,
+  "title": "AMD slides to 477.11 inside the 475.01-498.09 support zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "RIVN",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 13.86,
+  "title": "RIVN at 13.73 presses the 13.85-14.42 resistance zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 45410.82952,
+  "title": "BTC at 45,403 sits between a 47,423 lower high and 40,468",
+  "trade": null
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "2026-12-22-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1471.3,
+  "title": "ETH at 1,472 is capped by 1,522-1,602 after weekend high",
+  "trade": null
  }
 ]
