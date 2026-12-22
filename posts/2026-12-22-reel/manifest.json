@@ -1,0 +1,117 @@
+{
+ "slot": "2026-12-22-reel",
+ "session": "reel",
+ "kind": "scripted",
+ "note": "Evergreen: support and resistance in 20 seconds",
+ "post_at": "2026-12-22T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "How to draw support and resistance in 20 seconds",
+ "caption": "Support and resistance in 20 seconds: 1) find prices where the market turned back at least twice, 2) draw zones from the wicks, not thin lines, 3) trade the flip, when old resistance holds as support. Save it and try it on your watchlist today. Which chart are you drawing first?\n\nNot financial advice.\n\n#supportandresistance #technicalanalysis #trading #stocks #chartpatterns",
+ "script": {
+  "hook": "How to draw support and resistance in 20 seconds",
+  "scenes": [
+   {
+    "say": "Here's how to draw support and resistance in twenty seconds.",
+    "title": "",
+    "visual": "diagram",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "diagram": "range",
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Step one: find the prices where the market turned back at least twice. Up here, sellers showed up four times.",
+    "title": "1. Find the rejections",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [
+     "res_zone"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Step two: draw a zone, not a thin line. Use the wicks, not just the closes, because that's where the orders were sitting.",
+    "title": "2. Zones, not lines",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [
+     "sup_zone",
+     "wicks"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Step three: when price breaks out and holds above resistance, old resistance becomes new support. That's where the next trade is.",
+    "title": "3. Watch the flip",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [
+     "break"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Three steps, twenty seconds. Save it, and try it on the chart you're watching today.",
+    "title": "Save this",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "The 3 steps",
+    "card_lines": [
+     "> Find 2+ rejections",
+     "> Draw zones from the wicks",
+     "> Trade the flip"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "Support and resistance in 20 seconds: 1) find prices where the market turned back at least twice, 2) draw zones from the wicks, not thin lines, 3) trade the flip, when old resistance holds as support. Save it and try it on your watchlist today. Which chart are you drawing first?",
+  "hashtags": [
+   "supportandresistance",
+   "technicalanalysis",
+   "trading",
+   "stocks",
+   "chartpatterns"
+  ]
+ },
+ "source": "scripted",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-22-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-22-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-22-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 32.7,
+  "scenes": 5,
+  "words": 89,
+  "mb": 2.6
+ },
+ "symbols": [],
+ "usage": null,
+ "created_at": "2026-12-22T12:24:11.328480+00:00",
+ "status": "pending",
+ "issue": 49
+}
