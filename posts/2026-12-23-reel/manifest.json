@@ -1,0 +1,159 @@
+{
+ "slot": "2026-12-23-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-23T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "I flagged 3 levels. Here's what happened.",
+ "caption": "I flagged 3 levels. Here's what happened.\n\nNKE traded under its neckline and hit a low of 31.33. GM broke out and the trade is still open, target 94.07, stop 80.40. TSLA lost 399.84, so that one was a miss. It's only one to two sessions, so it's early.\n\nWatch GM at 94 and TSLA at 399.84. Which call should I track next?\n\nNot financial advice.\n\n#stocks #trading #technicalanalysis #GM #NKE",
+ "script": {
+  "hook": "I flagged 3 levels. Here's what happened.",
+  "scenes": [
+   {
+    "say": "I flagged 3 levels. Here's what happened. It's early, only one to two sessions.",
+    "title": "The scorecard",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "3 calls, 2 sessions",
+    "card_lines": [
+     "+ NKE: worked",
+     "+ GM: working, still open",
+     "- TSLA: missed"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "NKE first. I said it trades under the 35.36 neckline toward 31.79. It touched 31.33. That one worked.",
+    "title": "NKE: short bias",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "NKE",
+    "card_lines": [
+     "> Flagged: under 35.36",
+     "> Target: 31.79",
+     "+ Low since: 31.33"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "GM. I said it coils under 85.97. It broke out and hit 92. Now it's 89. The trade is still open. Target 94, stop 80.",
+    "title": "GM: still open",
+    "visual": "chart",
+    "symbol": "GM",
+    "bars": 90,
+    "sma": [
+     50
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 85.97,
+      "up": true,
+      "extend": false,
+      "label": "Ceiling 85.97",
+      "kind": "resistance"
+     },
+     {
+      "type": "level",
+      "price": 94.07,
+      "up": true,
+      "extend": false,
+      "label": "Target 94.07",
+      "kind": "target"
+     },
+     {
+      "type": "level",
+      "price": 80.4,
+      "up": true,
+      "extend": false,
+      "label": "Stop 80.40",
+      "kind": "stop"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "TSLA was the miss. I said 399.84 holds. It's 392 now, back under the line. I was wrong there, until it reclaims it.",
+    "title": "TSLA: the miss",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "TSLA",
+    "card_lines": [
+     "> Flagged: hold 399.84",
+     "- Now: 392.16",
+     "- Low since: 382.68"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "Two sessions is not a track record. So hold me to it. I'll post every result, good or bad. Tomorrow, a new level.",
+    "title": "Hold me to it",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Hold me to it",
+    "card_lines": [
+     "+ NKE: worked",
+     "+ GM: open",
+     "- TSLA: missed",
+     "> Tomorrow: a new level"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "I flagged 3 levels. Here's what happened.\n\nNKE traded under its neckline and hit a low of 31.33. GM broke out and the trade is still open, target 94.07, stop 80.40. TSLA lost 399.84, so that one was a miss. It's only one to two sessions, so it's early.\n\nWatch GM at 94 and TSLA at 399.84. Which call should I track next?",
+  "hashtags": [
+   "stocks",
+   "trading",
+   "technicalanalysis",
+   "GM",
+   "NKE"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-23-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-23-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-23-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 48.7,
+  "scenes": 5,
+  "words": 103,
+  "mb": 3.5
+ },
+ "symbols": [
+  "GM"
+ ],
+ "usage": {
+  "input_tokens": 32064,
+  "output_tokens": 2790,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.092
+ },
+ "created_at": "2026-12-23T12:25:02.814135+00:00",
+ "status": "pending",
+ "issue": 52
+}
