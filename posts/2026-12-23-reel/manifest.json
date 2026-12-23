@@ -154,6 +154,12 @@
   "cost_usd": 0.092
  },
  "created_at": "2026-12-23T12:25:02.814135+00:00",
- "status": "pending",
- "issue": 52
+ "status": "published",
+ "issue": 52,
+ "published": {
+  "media_id": "18143591842735176",
+  "permalink": "https://www.instagram.com/reel/DhSr1qGhrLK/",
+  "timestamp": "2026-12-23T13:00:54+0000"
+ },
+ "published_at": "2026-12-23T13:01:03.588661+00:00"
 }
