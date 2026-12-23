@@ -864,5 +864,87 @@
   "price": 1471.3,
   "title": "ETH at 1,472 is capped by 1,522-1,602 after weekend high",
   "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 728.7,
+  "title": "SPY 728.70 under the 741.32 neckline, range intact",
+  "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 677.989990234375,
+  "title": "QQQ 669.30 slips below the 672.90-679.06 zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "SPCX",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 151.77000427246094,
+  "title": "SPCX 152.65 holds 144.26-148.70 support under 153.90 cap",
+  "trade": {
+   "direction": "long",
+   "entry": 155.0,
+   "stop": 143.5,
+   "target": 175.32,
+   "rr": 1.77
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "MSTR",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 57.97999954223633,
+  "title": "MSTR 62.38 bounces from the wedge, 69.43-72.04 is the test",
+  "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "SMH",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 465.92999267578125,
+  "title": "SMH 440.58 tests 435.69-449.09 support on chip jitters",
+  "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "COUNTER-TREND LONG",
+  "price": 47297.38,
+  "title": "BTC 47,324 clears the 46,154 pennant line, 51,002 is next",
+  "trade": null
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1522.78,
+  "title": "ETH 1,523 below 1,589-1,622 supply, bear flag live",
+  "trade": {
+   "direction": "short",
+   "entry": 1590.0,
+   "stop": 1640.0,
+   "target": 1301.0,
+   "rr": 5.78
+  }
  }
 ]
