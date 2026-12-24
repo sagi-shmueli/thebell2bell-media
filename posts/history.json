@@ -946,5 +946,93 @@
    "target": 1301.0,
    "rr": 5.78
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 734.44,
+  "title": "SPY 734.44 presses under the 741.32 double-bottom neckline",
+  "trade": null
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 677.260009765625,
+  "title": "QQQ 676.08 sits in 672.99-678.97 under the 681.57 lid",
+  "trade": null
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "MP",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 40.08000183105469,
+  "title": "MP 38.40 backs off range top 41.32 after a 23% weekly run",
+  "trade": null
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "CRWV",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 55.7400016784668,
+  "title": "CRWV 55.33 sits under the 56.93 double-bottom neckline",
+  "trade": {
+   "direction": "long",
+   "entry": 57.441877496981014,
+   "stop": 49.76371961990256,
+   "target": 72.79819325113792,
+   "rr": 2.0
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "DIS",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 134.94,
+  "title": "DIS 135.25 tests 133.46-135.87 at four-year highs",
+  "trade": {
+   "direction": "long",
+   "entry": 136.1,
+   "stop": 131.4,
+   "target": 143.5,
+   "rr": 1.57
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 48178.17,
+  "title": "BTC 48,210 presses the bear pennant top at 49,185",
+  "trade": null
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1560.11,
+  "title": "ETH 1,560.66 inside 1,522-1,602 under the bear flag top",
+  "trade": {
+   "direction": "short",
+   "entry": 1518.0,
+   "stop": 1622.0,
+   "target": 1367.0,
+   "rr": 1.45
+  }
  }
 ]
