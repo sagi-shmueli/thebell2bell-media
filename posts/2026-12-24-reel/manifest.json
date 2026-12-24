@@ -1,0 +1,161 @@
+{
+ "slot": "2026-12-24-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-24T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "The one SPY level that matters into year-end",
+ "caption": "The one SPY level that matters into year-end is 741.\n\nSPY closed at 734, under the 200 day average and the last lower high. Today is a half day, so volume will be thin. Watch whether it can close above 741. Below it, I stay cautious and look at 688 as support.\n\nDo you think SPY ends the year above 741?\n\nNot financial advice.\n\n#SPY #stockmarket #technicalanalysis #daytrading #investing",
+ "script": {
+  "hook": "The one SPY level that matters into year-end",
+  "scenes": [
+   {
+    "say": "The one SPY level that matters into year-end is 741. Stocks close at 1 PM today, so expect thin volume.",
+    "title": "SPY into year-end",
+    "visual": "chart",
+    "symbol": "SPY",
+    "bars": 120,
+    "sma": [
+     50,
+     200
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 741.32,
+      "up": true,
+      "extend": false,
+      "label": "741 lower high",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "It is the last lower high. SPY sits at 734, just under its 200 day average near 737.",
+    "title": "Stuck under the 200 day",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "sma",
+      "n": 200,
+      "up": true,
+      "extend": false,
+      "label": "200 day",
+      "kind": "level"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "A close above 741 breaks the lower highs. Then the zone from 748 to 752 is next.",
+    "title": "Above 741",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "zone",
+      "lo": 747.75,
+      "hi": 752.21,
+      "up": true,
+      "extend": false,
+      "label": "748 to 752",
+      "kind": "target"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Fail here and I watch 688, the recent low. That is the next real support.",
+    "title": "Below 741",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "zone",
+      "lo": 684.9,
+      "hi": 689.61,
+      "up": true,
+      "extend": false,
+      "label": "685 to 690",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "I lean cautious below 741. A close above it proves me wrong. Follow for the weekly report.",
+    "title": "My lean",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "SPY: the 741 line",
+    "card_lines": [
+     "+ Close above 741: bulls take over",
+     "> Under 741: stay cautious",
+     "- Lose 688: the dip turns ugly",
+     "> Wrong if SPY closes above 741"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "The one SPY level that matters into year-end is 741.\n\nSPY closed at 734, under the 200 day average and the last lower high. Today is a half day, so volume will be thin. Watch whether it can close above 741. Below it, I stay cautious and look at 688 as support.\n\nDo you think SPY ends the year above 741?",
+  "hashtags": [
+   "SPY",
+   "stockmarket",
+   "technicalanalysis",
+   "daytrading",
+   "investing"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-24-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-24-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-24-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 42.5,
+  "scenes": 5,
+  "words": 87,
+  "mb": 4.1
+ },
+ "symbols": [
+  "SPY"
+ ],
+ "usage": {
+  "input_tokens": 29241,
+  "output_tokens": 2785,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.0863
+ },
+ "created_at": "2026-12-24T12:25:09.670417+00:00",
+ "status": "pending",
+ "issue": 54
+}
