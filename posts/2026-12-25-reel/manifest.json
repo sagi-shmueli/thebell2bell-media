@@ -1,0 +1,128 @@
+{
+ "slot": "2026-12-25-reel",
+ "session": "reel",
+ "kind": "scripted",
+ "note": "Market closed (Christmas): 3 patterns before 2027",
+ "post_at": "2026-12-25T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "3 chart patterns worth learning before 2027",
+ "caption": "Markets are closed, so here are 3 chart patterns worth learning before 2027: the bull flag, the ascending triangle and the double bottom. Each one has a clear trigger, and that's the only part that matters. Which one should I break down first: flag, triangle or bottom?\n\nNot financial advice.\n\n#chartpatterns #technicalanalysis #trading #stocks #learntotrade",
+ "script": {
+  "hook": "3 chart patterns worth learning before 2027",
+  "scenes": [
+   {
+    "say": "Markets are closed for Christmas, so here are three chart patterns worth learning before twenty twenty-seven.",
+    "title": "",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "3 patterns for 2027",
+    "card_lines": [
+     "+ Bull flag",
+     "+ Ascending triangle",
+     "+ Double bottom"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "One: the bull flag. A sharp move up, then a tight drift lower on lighter volume. The trigger is the break of the flag's top line.",
+    "title": "1. Bull flag",
+    "visual": "diagram",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "diagram": "bull_flag",
+    "draw": [
+     "pole",
+     "upper",
+     "lower",
+     "break"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Two: the ascending triangle. Sellers defend the same price, but buyers keep stepping in higher. Eventually, the ceiling gives way.",
+    "title": "2. Ascending triangle",
+    "visual": "diagram",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "diagram": "ascending_triangle",
+    "draw": [
+     "flat",
+     "rising",
+     "break"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Three: the double bottom. Two lows at the same level, and the trigger is a close above the neckline in the middle.",
+    "title": "3. Double bottom",
+    "visual": "diagram",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "diagram": "double_bottom",
+    "draw": [
+     "b1",
+     "b2",
+     "neckline",
+     "break"
+    ],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Which one do you want broken down first? Tell me in the comments.",
+    "title": "Your pick?",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Which one first?",
+    "card_lines": [
+     "> Comment: flag, triangle or bottom"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "Markets are closed, so here are 3 chart patterns worth learning before 2027: the bull flag, the ascending triangle and the double bottom. Each one has a clear trigger, and that's the only part that matters. Which one should I break down first: flag, triangle or bottom?",
+  "hashtags": [
+   "chartpatterns",
+   "technicalanalysis",
+   "trading",
+   "stocks",
+   "learntotrade"
+  ]
+ },
+ "source": "scripted",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-25-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-25-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-25-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 35.6,
+  "scenes": 5,
+  "words": 97,
+  "mb": 2.5
+ },
+ "symbols": [],
+ "usage": null,
+ "created_at": "2026-12-25T12:22:38.562969+00:00",
+ "status": "pending",
+ "issue": 55
+}
