@@ -123,6 +123,12 @@
  "symbols": [],
  "usage": null,
  "created_at": "2026-12-25T12:22:38.562969+00:00",
- "status": "pending",
- "issue": 55
+ "status": "published",
+ "issue": 55,
+ "published": {
+  "media_id": "18142508344630331",
+  "permalink": "https://www.instagram.com/reel/DhX1bn_BAcO/",
+  "timestamp": "2026-12-25T13:00:55+0000"
+ },
+ "published_at": "2026-12-25T13:01:03.221699+00:00"
 }
