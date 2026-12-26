@@ -1,0 +1,151 @@
+{
+ "slot": "2026-12-26-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-26T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "The golden cross is late. Here's the proof.",
+ "caption": "The golden cross is late. Here's the proof.\n\nBitcoin's 50-day crossed the 200-day in September, after a 36% rally off the low. Price then fell 37%. Crosses confirm a move. They rarely start one.\n\nIn the next days, watch whether Bitcoin can reclaim its 200-day near 68,400 and keep making higher lows.\n\nDo you trade the golden cross, or do you wait for price?\n\nNot financial advice.\n\n#goldencross #bitcoin #technicalanalysis #tradingeducation #movingaverages",
+ "script": {
+  "hook": "The golden cross is late. Here's the proof.",
+  "scenes": [
+   {
+    "say": "The golden cross is a lagging indicator. Here's the proof. Look at Bitcoin.",
+    "title": "Golden cross, tested",
+    "visual": "chart",
+    "symbol": "BTC",
+    "bars": 240,
+    "sma": [
+     50,
+     200
+    ],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "This is the low, near 57,700.",
+    "title": "Where the move started",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "marker",
+      "price": 57717.55,
+      "x": -179,
+      "up": true,
+      "extend": false,
+      "label": "Low 57,718",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "On September 8, the 50-day crossed above the 200-day. Price was 78,400. That is 36% above the low. Most of the move was already done.",
+    "title": "The cross arrives",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "marker",
+      "price": 78447.11,
+      "x": -110,
+      "up": false,
+      "extend": false,
+      "label": "Cross 78,447",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Since the cross, Bitcoin is down 37%. The December death cross had the same problem. It showed up after a 48% drop.",
+    "title": "Late both ways",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 68382.75,
+      "up": true,
+      "extend": false,
+      "label": "200-day 68,383",
+      "kind": "level"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "So I watch price instead. Does it reclaim the 200-day, near 68,400? Does it keep making higher lows? That is earlier information. Tomorrow I'll bring you one level.",
+    "title": "What I watch instead",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Earlier than the cross",
+    "card_lines": [
+     "> Price reclaims the 200-day",
+     "+ Higher lows hold",
+     "- The cross only confirms"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "The golden cross is late. Here's the proof.\n\nBitcoin's 50-day crossed the 200-day in September, after a 36% rally off the low. Price then fell 37%. Crosses confirm a move. They rarely start one.\n\nIn the next days, watch whether Bitcoin can reclaim its 200-day near 68,400 and keep making higher lows.\n\nDo you trade the golden cross, or do you wait for price?",
+  "hashtags": [
+   "goldencross",
+   "bitcoin",
+   "technicalanalysis",
+   "tradingeducation",
+   "movingaverages"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-26-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-26-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-26-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 44.4,
+  "scenes": 5,
+  "words": 94,
+  "mb": 4.0
+ },
+ "symbols": [
+  "BTC"
+ ],
+ "usage": {
+  "input_tokens": 31367,
+  "output_tokens": 2142,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.0842
+ },
+ "created_at": "2026-12-26T12:22:40.992846+00:00",
+ "status": "pending",
+ "issue": 56
+}
