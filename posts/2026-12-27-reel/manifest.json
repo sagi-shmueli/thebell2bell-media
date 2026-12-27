@@ -122,6 +122,12 @@
  ],
  "usage": null,
  "created_at": "2026-12-27T12:22:03.086416+00:00",
- "status": "pending",
- "issue": 57
+ "status": "published",
+ "issue": 57,
+ "published": {
+  "media_id": "18655709791065482",
+  "permalink": "https://www.instagram.com/reel/Dhc_BKuBHWw/",
+  "timestamp": "2026-12-27T13:00:54+0000"
+ },
+ "published_at": "2026-12-27T13:01:00.218945+00:00"
 }
