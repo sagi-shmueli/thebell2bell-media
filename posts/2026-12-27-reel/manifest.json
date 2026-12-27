@@ -1,0 +1,127 @@
+{
+ "slot": "2026-12-27-reel",
+ "session": "reel",
+ "kind": "scripted",
+ "note": "Behind the scenes: Sunday watchlist",
+ "post_at": "2026-12-27T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "How I build my watchlist in 10 minutes every Sunday",
+ "caption": "My Sunday watchlist in 10 minutes: SPY and QQQ vs the 50-day for direction, then who's moving (volume, new highs and lows, earnings), then five names max with one level each and an alert. No level, no trade. How do you build yours?\n\nNot financial advice.\n\n#watchlist #trading #stocks #technicalanalysis #SPY",
+ "script": {
+  "hook": "How I build my watchlist in 10 minutes every Sunday",
+  "scenes": [
+   {
+    "say": "Here's how I build my watchlist in ten minutes, every Sunday.",
+    "title": "",
+    "visual": "grid",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": [
+     "SPY",
+     "QQQ",
+     "TSLA",
+     "NVDA",
+     "BTC",
+     "ETH"
+    ]
+   },
+   {
+    "say": "Minutes one to three: SPY and QQQ. Above or below the fifty-day average? That tells me whether to hunt longs or shorts.",
+    "title": "Minutes 1-3: direction",
+    "visual": "chart",
+    "symbol": "SPY",
+    "bars": 120,
+    "sma": [
+     50
+    ],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Minutes four to seven: the names with the biggest volume, new highs or new lows, and earnings coming up next week.",
+    "title": "Minutes 4-7: who's moving",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Who's moving",
+    "card_lines": [
+     "> Biggest volume of the week",
+     "> New highs and new lows",
+     "> Earnings next week"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "Last three minutes: five names, max. One level for each. I set an alert, and I close the chart. No level, no trade.",
+    "title": "Minutes 8-10: one level each",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "The list",
+    "card_lines": [
+     "> Five names, max",
+     "> One level per name",
+     "> Alert set, chart closed"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "That's the whole system. Follow, and you'll get the level every morning before the bell.",
+    "title": "",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [
+     "+ Posted here every morning"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "My Sunday watchlist in 10 minutes: SPY and QQQ vs the 50-day for direction, then who's moving (volume, new highs and lows, earnings), then five names max with one level each and an alert. No level, no trade. How do you build yours?",
+  "hashtags": [
+   "watchlist",
+   "trading",
+   "stocks",
+   "technicalanalysis",
+   "SPY"
+  ]
+ },
+ "source": "scripted",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-27-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-27-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-27-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 35.0,
+  "scenes": 5,
+  "words": 92,
+  "mb": 3.0
+ },
+ "symbols": [
+  "SPY"
+ ],
+ "usage": null,
+ "created_at": "2026-12-27T12:22:03.086416+00:00",
+ "status": "pending",
+ "issue": 57
+}
