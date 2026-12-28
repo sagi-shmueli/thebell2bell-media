@@ -1034,5 +1034,99 @@
    "target": 1367.0,
    "rr": 1.45
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 740.23,
+  "title": "SPY 740.23 pins under the 741.32 double-bottom neckline",
+  "trade": null
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 680.8400268554688,
+  "title": "QQQ 673.14 sits on the 673.10 floor of the reclaimed zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 760.1900024414062,
+  "title": "MU 729.31 loses the 764.94 flag floor, 641-662 in view",
+  "trade": {
+   "direction": "short",
+   "entry": 729.3,
+   "stop": 792.0,
+   "target": 642.0,
+   "rr": 1.39
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "NVDA",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 141.83,
+  "title": "NVDA 138.07 sits under 144.64-150.09, lower highs intact",
+  "trade": {
+   "direction": "short",
+   "entry": 138.0,
+   "stop": 151.0,
+   "target": 119.5,
+   "rr": 1.42
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "MP",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 41.560001373291016,
+  "title": "MP 43.00 pushes into 43.03, double-bottom neckline 41.97",
+  "trade": {
+   "direction": "long",
+   "entry": 43.03,
+   "stop": 39.8,
+   "target": 48.5,
+   "rr": 1.69
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 48102.97,
+  "title": "BTC 48,125 coils inside the 44,306-49,307 triangle",
+  "trade": null
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "2026-12-28-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1530.24,
+  "title": "ETH 1,530.66 retests the broken wedge, 1,305 target",
+  "trade": {
+   "direction": "short",
+   "entry": 1530.66,
+   "stop": 1650.0,
+   "target": 1305.31,
+   "rr": 1.89
+  }
  }
 ]
