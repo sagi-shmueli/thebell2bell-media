@@ -1128,5 +1128,87 @@
    "target": 1305.31,
    "rr": 1.89
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 738.58,
+  "title": "SPY 738.58 presses the 741.32 double-bottom neckline",
+  "trade": null
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 678.6699829101562,
+  "title": "QQQ 676.28 stalls in 673.17-678.79 under a double top",
+  "trade": null
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "USAR",
+  "crypto": false,
+  "bias": "EVENT SETUP",
+  "price": 6.894999980926514,
+  "title": "USAR 6.83 cools after the spike; 8.31-9.01 is the test",
+  "trade": null
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 746.260009765625,
+  "title": "MU 740.57 retests the broken flag under 751.77-783.04",
+  "trade": {
+   "direction": "short",
+   "entry": 740.0,
+   "stop": 795.0,
+   "target": 662.0,
+   "rr": 1.42
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "SMCI",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 26.729999542236328,
+  "title": "SMCI 26.54 retests the 26.74 neckline, 32.72 is the target",
+  "trade": null
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 48312.84,
+  "title": "BTC 48,318 coils under the 50,288-51,367 resistance",
+  "trade": null
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1547.23,
+  "title": "ETH 1,548 retests the broken wedge under 1,576-1,636",
+  "trade": {
+   "direction": "short",
+   "entry": 1540.0,
+   "stop": 1696.0,
+   "target": 1282.0,
+   "rr": 1.65
+  }
  }
 ]
