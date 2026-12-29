@@ -1,0 +1,135 @@
+{
+ "slot": "2026-12-29-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-29T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "I watch one BTC floor this week: 42,465",
+ "caption": "I watch one BTC floor this week: 42,465. Bitcoin is about 12% above it. Hold it and the range stays. Close below and the double top confirms. A close above 51,732 proves my cautious lean wrong. Save this for the open. Does BTC hold the floor or lose it this week?\n\nNot financial advice.\n\n#bitcoin #btc #crypto #technicalanalysis #trading",
+ "script": {
+  "hook": "I watch one BTC floor this week: 42,465",
+  "scenes": [
+   {
+    "say": "I watch one Bitcoin floor this week, and it is 42,465. Price is near 48,300, so that floor is about 12% away.",
+    "title": "The one BTC floor",
+    "visual": "chart",
+    "symbol": "BTC",
+    "bars": 120,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 42465.0,
+      "up": true,
+      "extend": false,
+      "label": "Floor 42,465",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "It is the lowest price in 20 days. It is also the neckline of a possible double top, with tops near 51,000.",
+    "title": "Why this floor",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "zone",
+      "lo": 50288.0,
+      "hi": 51367.0,
+      "up": true,
+      "extend": false,
+      "label": "Double top area",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Hold it, and Bitcoin stays in a range. Close below, and the double top confirms. The next zone is 40,500 to 41,200.",
+    "title": "Hold or lose it",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "zone",
+      "lo": 40504.0,
+      "hi": 41234.0,
+      "up": true,
+      "extend": false,
+      "label": "Next zone",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "To flip bullish, I need a close above 51,700. Until then, I lean cautious. Follow for tomorrow's level.",
+    "title": "What flips it",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "BTC plan this week",
+    "card_lines": [
+     "> Floor: 42,465",
+     "- Lose it: 40,500 to 41,200",
+     "+ Flip: close above 51,732"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "I watch one BTC floor this week: 42,465. Bitcoin is about 12% above it. Hold it and the range stays. Close below and the double top confirms. A close above 51,732 proves my cautious lean wrong. Save this for the open. Does BTC hold the floor or lose it this week?",
+  "hashtags": [
+   "bitcoin",
+   "btc",
+   "crypto",
+   "technicalanalysis",
+   "trading"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 41.4,
+  "scenes": 4,
+  "words": 84,
+  "mb": 3.1
+ },
+ "symbols": [
+  "BTC"
+ ],
+ "usage": {
+  "input_tokens": 31615,
+  "output_tokens": 2987,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.0931
+ },
+ "created_at": "2026-12-29T12:24:46.634161+00:00",
+ "status": "pending",
+ "issue": 62
+}
