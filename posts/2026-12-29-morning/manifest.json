@@ -1,0 +1,869 @@
+{
+ "slot": "2026-12-29-morning",
+ "session": "morning",
+ "post_at": "2026-12-29T08:00:00-05:00",
+ "files": [
+  "story-01.jpg",
+  "story-02.jpg",
+  "story-03.jpg",
+  "story-04.jpg",
+  "story-05.jpg",
+  "story-06.jpg",
+  "story-07.jpg",
+  "story-08.jpg",
+  "story-09.jpg"
+ ],
+ "caption": "SPY sits just under its 741.32 neckline while QQQ stalls at a double top. Today's levels, plus USAR, MU, SMCI, GM, BTC and ETH.\n\nSPY 738.58: double-bottom neckline at 741.32, with price on its averages near 737.4-737.9. A close above opens 747.89-752.07, then 756.97-764.75. The lower highs argue for patience until then. Weekly resistance sits at 746-764.\n\nQQQ 676.28 premarket: stuck in 673.17-678.79 under a double top. Above 681.08 voids it; below 673.17 keeps the 606.23 neckline in view. The weekly double top is already confirmed, so rallies need proof.\n\nUSAR 6.83: rare earths popped on China export-ban talk, 4.3x volume. Fundamentals are thin (Q3 revenue $3.0M, operating cash outflow $152.9M), so this is a headline trade. The test is 8.31-9.01.\n\nMU 740.57: bear flag breakdown retesting 751.77-783.04. The business is booming (last quarter revenue $63.6B, EPS 41.19, gross margin 86.7%), but price is below its averages and the market is pricing peak-cycle risk. Under 662 matters more than any headline.\n\nSMCI 26.54: sitting on the 26.74 neckline. Revenue exploded to $19.9B but gross margin fell to 12.7% and free cash flow was negative. The share-authorization request is a drag.\n\nGM follow-up: our Dec 21 triangle call at 85.10 is +6.7% at 90.83. The trade is still open; 94.07 is the target and 86.10 the breakout retest.\n\nBTC 48,318 and ETH 1,548 are both below their averages. BTC needs 50,549; ETH needs 1,636 to reverse the wedge breakdown.\n\nMarket: Cuba strike and chip export curbs are the tone-setters on thin holiday volume.\n\nEducational chart analysis, not financial advice. Do your own research; trading involves risk of loss.\n\n#SPY #QQQ #Semiconductors #Bitcoin #TechnicalAnalysis",
+ "ideas": [
+  {
+   "symbol": "SPY",
+   "crypto": false,
+   "price": 738.58,
+   "title": "SPY 738.58 presses the 741.32 double-bottom neckline",
+   "follow_up": false,
+   "bias": "WATCH",
+   "daily_patterns": [
+    {
+     "id": "SPY-D1",
+     "name": "Double bottom",
+     "bias": "bull",
+     "status": "forming",
+     "quality": 0.71,
+     "summary": "Double bottom at 686.75/687.76, neckline 741.32, not confirmed; measured target 795.89",
+     "levels": {
+      "neckline": 741.32,
+      "peak": 686.75
+     },
+     "target": 795.89,
+     "invalidation": 683.3235
+    },
+    {
+     "id": "SPY-D3",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.85,
+     "summary": "Support \u2192 resistance zone 747.89\u2013752.07, 2 touches, 0.8 ATR away",
+     "levels": {
+      "low": 747.8868,
+      "high": 752.0732,
+      "dist_atr": 0.8148
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SPY-D4",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 1.0,
+     "summary": "Resistance zone 756.97\u2013764.75, 4 touches, 1.6 ATR away",
+     "levels": {
+      "low": 756.9668,
+      "high": 764.7532,
+      "dist_atr": 1.6098
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "SPY-W1",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.71,
+     "summary": "Support zone 713.10\u2013732.58, 2 touches, 0.3 ATR away",
+     "levels": {
+      "low": 713.1039,
+      "high": 732.5761,
+      "dist_atr": 0.2591
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SPY-W2",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.74,
+     "summary": "Resistance zone 746.12\u2013763.88, 2 touches, 0.3 ATR away",
+     "levels": {
+      "low": 746.1239,
+      "high": 763.8761,
+      "dist_atr": 0.3255
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "QQQ",
+   "crypto": false,
+   "price": 678.6699829101562,
+   "title": "QQQ 676.28 stalls in 673.17-678.79 under a double top",
+   "follow_up": false,
+   "bias": "WATCH",
+   "daily_patterns": [
+    {
+     "id": "QQQ-D1",
+     "name": "Double top",
+     "bias": "bear",
+     "status": "forming",
+     "quality": 0.71,
+     "summary": "Double top at 676.49/675.47, neckline 606.23, not confirmed; measured target 535.97",
+     "levels": {
+      "neckline": 606.23,
+      "peak": 676.49
+     },
+     "target": 535.97,
+     "invalidation": 681.0808
+    },
+    {
+     "id": "QQQ-D2",
+     "name": "Price inside zone",
+     "bias": "neutral",
+     "status": "testing",
+     "quality": 0.74,
+     "summary": "Price inside zone 673.17\u2013678.79, 2 touches, 0.0 ATR away",
+     "levels": {
+      "low": 673.1746,
+      "high": 678.7854,
+      "dist_atr": 0.0
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "QQQ-D3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 1.0,
+     "summary": "Resistance zone 693.27\u2013703.75, 4 touches, 1.0 ATR away",
+     "levels": {
+      "low": 693.2746,
+      "high": 703.7454,
+      "dist_atr": 0.9544
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "QQQ-W2",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.94,
+     "summary": "Support \u2192 resistance zone 681.56\u2013704.81, 2 touches, 0.1 ATR away",
+     "levels": {
+      "low": 681.5552,
+      "high": 704.8148,
+      "dist_atr": 0.0899
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "QQQ-W3",
+     "name": "Resistance \u2192 support",
+     "bias": "neutral",
+     "status": "reclaimed",
+     "quality": 1.0,
+     "summary": "Resistance \u2192 support zone 624.40\u2013641.82, 3 touches, 1.1 ATR away",
+     "levels": {
+      "low": 624.3952,
+      "high": 641.8248,
+      "dist_atr": 1.1479
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "USAR",
+   "crypto": false,
+   "price": 6.894999980926514,
+   "title": "USAR 6.83 cools after the spike; 8.31-9.01 is the test",
+   "follow_up": false,
+   "bias": "EVENT SETUP",
+   "daily_patterns": [
+    {
+     "id": "USAR-D1",
+     "name": "Double bottom",
+     "bias": "bull",
+     "status": "forming",
+     "quality": 0.58,
+     "summary": "Double bottom at 6.01/6.20, neckline 8.43, not confirmed; measured target 10.85",
+     "levels": {
+      "neckline": 8.429,
+      "peak": 6.01
+     },
+     "target": 10.848,
+     "invalidation": 5.7692
+    },
+    {
+     "id": "USAR-D3",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.75,
+     "summary": "Support zone 5.89\u20136.32, 2 touches, 0.7 ATR away",
+     "levels": {
+      "low": 5.8896,
+      "high": 6.3204,
+      "dist_atr": 0.7158
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "USAR-D4",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.74,
+     "summary": "Resistance zone 8.31\u20139.01, 2 touches, 1.8 ATR away",
+     "levels": {
+      "low": 8.3086,
+      "high": 9.0054,
+      "dist_atr": 1.761
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "USAR-W3",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.69,
+     "summary": "Support zone 4.01\u20134.73, 1 touches, 0.9 ATR away",
+     "levels": {
+      "low": 4.0099,
+      "high": 4.7301,
+      "dist_atr": 0.9017
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "USAR-W4",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.8,
+     "summary": "Support \u2192 resistance zone 11.09\u201312.09, 2 touches, 1.7 ATR away",
+     "levels": {
+      "low": 11.0899,
+      "high": 12.0851,
+      "dist_atr": 1.7472
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "MU",
+   "crypto": false,
+   "price": 746.260009765625,
+   "title": "MU 740.57 retests the broken flag under 751.77-783.04",
+   "follow_up": false,
+   "bias": "SHORT BIAS",
+   "daily_patterns": [
+    {
+     "id": "MU-D1",
+     "name": "Bear flag",
+     "bias": "bear",
+     "status": "breakdown",
+     "quality": 0.8,
+     "summary": "Bear flag over 20 bars (2+2 touches); upper line now 938.32, lower 773.48; breakdown; measured target 494.03",
+     "levels": {
+      "upper": 938.32,
+      "lower": 773.4781,
+      "height": 279.45
+     },
+     "target": 494.0281,
+     "invalidation": 938.32
+    },
+    {
+     "id": "MU-D3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.74,
+     "summary": "Resistance zone 751.77\u2013783.04, 2 touches, 0.1 ATR away",
+     "levels": {
+      "low": 751.767,
+      "high": 783.043,
+      "dist_atr": 0.1002
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "MU-D5",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.75,
+     "summary": "Support zone 641.76\u2013662.12, 2 touches, 1.5 ATR away",
+     "levels": {
+      "low": 641.757,
+      "high": 662.123,
+      "dist_atr": 1.5311
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "MU-W2",
+     "name": "Resistance \u2192 support",
+     "bias": "neutral",
+     "status": "reclaimed",
+     "quality": 0.84,
+     "summary": "Resistance \u2192 support zone 437.15\u2013489.69, 2 touches, 2.1 ATR away",
+     "levels": {
+      "low": 437.1505,
+      "high": 489.6895,
+      "dist_atr": 2.0974
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "MU-W3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.59,
+     "summary": "Resistance zone 1,237\u20131,273, 1 touches, 4.0 ATR away",
+     "levels": {
+      "low": 1236.6505,
+      "high": 1273.3495,
+      "dist_atr": 4.0087
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": {
+    "direction": "short",
+    "entry": 740.0,
+    "stop": 795.0,
+    "target": 662.0,
+    "rr": 1.42
+   },
+   "trade_rejected": null
+  },
+  {
+   "symbol": "SMCI",
+   "crypto": false,
+   "price": 26.729999542236328,
+   "title": "SMCI 26.54 retests the 26.74 neckline, 32.72 is the target",
+   "follow_up": false,
+   "bias": "WATCH",
+   "daily_patterns": [
+    {
+     "id": "SMCI-D2",
+     "name": "Double bottom",
+     "bias": "bull",
+     "status": "confirmed",
+     "quality": 0.83,
+     "summary": "Double bottom at 21.02/20.76, neckline 26.74, confirmed; measured target 32.72",
+     "levels": {
+      "neckline": 26.74,
+      "peak": 20.76
+     },
+     "target": 32.72,
+     "invalidation": 20.2471
+    },
+    {
+     "id": "SMCI-D3",
+     "name": "Price inside zone",
+     "bias": "neutral",
+     "status": "testing",
+     "quality": 0.99,
+     "summary": "Price inside zone 25.55\u201327.00, 3 touches, 0.0 ATR away",
+     "levels": {
+      "low": 25.5536,
+      "high": 26.9964,
+      "dist_atr": 0.0
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SMCI-D4",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.68,
+     "summary": "Resistance zone 30.66\u201331.45, 2 touches, 2.3 ATR away",
+     "levels": {
+      "low": 30.6636,
+      "high": 31.4464,
+      "dist_atr": 2.301
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "SMCI-W2",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.94,
+     "summary": "Support zone 18.71\u201321.53, 2 touches, 1.0 ATR away",
+     "levels": {
+      "low": 18.7059,
+      "high": 21.5341,
+      "dist_atr": 1.0068
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "SMCI-W3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.62,
+     "summary": "Resistance zone 34.17\u201336.65, 2 touches, 1.4 ATR away",
+     "levels": {
+      "low": 34.1659,
+      "high": 36.6541,
+      "dist_atr": 1.4408
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "GM",
+   "crypto": false,
+   "price": 90.83,
+   "title": "GM 90.83 follow-up: breakout holds, 94.07 target in view",
+   "follow_up": true,
+   "bias": "LONG BIAS",
+   "daily_patterns": [
+    {
+     "id": "GM-D1",
+     "name": "Ascending triangle",
+     "bias": "bull",
+     "status": "breakout",
+     "quality": 1.0,
+     "summary": "Ascending triangle over 28 bars (3+4 touches); upper line now 85.91, lower 81.25; breakout; measured target 94.44",
+     "levels": {
+      "upper": 85.9131,
+      "lower": 81.247,
+      "height": 8.5283
+     },
+     "target": 94.4414,
+     "invalidation": 81.247
+    },
+    {
+     "id": "GM-D4",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.56,
+     "summary": "Resistance zone 93.27\u201394.13, 1 touches, 0.8 ATR away",
+     "levels": {
+      "low": 93.2682,
+      "high": 94.1318,
+      "dist_atr": 0.8469
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "GM-D5",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 1.0,
+     "summary": "Support zone 85.36\u201386.56, 4 touches, 1.5 ATR away",
+     "levels": {
+      "low": 85.3582,
+      "high": 86.5618,
+      "dist_atr": 1.4826
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "GM-W3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.92,
+     "summary": "Resistance zone 90.99\u201394.56, 2 touches, 0.0 ATR away",
+     "levels": {
+      "low": 90.9853,
+      "high": 94.5647,
+      "dist_atr": 0.0269
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "GM-W4",
+     "name": "Resistance \u2192 support",
+     "bias": "neutral",
+     "status": "reclaimed",
+     "quality": 0.89,
+     "summary": "Resistance \u2192 support zone 81.81\u201386.27, 2 touches, 0.8 ATR away",
+     "levels": {
+      "low": 81.8053,
+      "high": 86.2747,
+      "dist_atr": 0.7902
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": {
+    "direction": "long",
+    "entry": 86.1,
+    "stop": 80.4,
+    "target": 94.07,
+    "rr": 1.4
+   },
+   "trade_rejected": null
+  },
+  {
+   "symbol": "BTC",
+   "crypto": true,
+   "price": 48312.84,
+   "title": "BTC 48,318 coils under the 50,288-51,367 resistance",
+   "follow_up": false,
+   "bias": "WATCH",
+   "daily_patterns": [
+    {
+     "id": "BTC-D1",
+     "name": "Ascending triangle",
+     "bias": "bull",
+     "status": "forming",
+     "quality": 0.56,
+     "summary": "Ascending triangle over 28 bars (2+2 touches); upper line now 50,549, lower 44,459; forming; measured target 61,483",
+     "levels": {
+      "upper": 50549.2587,
+      "lower": 44459.0046,
+      "height": 10933.5272
+     },
+     "target": 61482.7859,
+     "invalidation": 44459.0046
+    },
+    {
+     "id": "BTC-D3",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.78,
+     "summary": "Resistance zone 50,288\u201351,367, 2 touches, 0.8 ATR away",
+     "levels": {
+      "low": 50288.0915,
+      "high": 51366.6585,
+      "dist_atr": 0.8118
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "BTC-D4",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.61,
+     "summary": "Support zone 40,504\u201341,234, 1 touches, 2.9 ATR away",
+     "levels": {
+      "low": 40504.4915,
+      "high": 41234.4885,
+      "dist_atr": 2.9089
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "BTC-W1",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.68,
+     "summary": "Support zone 39,809\u201341,930, 1 touches, 0.9 ATR away",
+     "levels": {
+      "low": 39809.2775,
+      "high": 41929.7025,
+      "dist_atr": 0.9031
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "BTC-W2",
+     "name": "Support \u2192 resistance",
+     "bias": "neutral",
+     "status": "lost",
+     "quality": 0.89,
+     "summary": "Support \u2192 resistance zone 56,657\u201361,061, 2 touches, 1.2 ATR away",
+     "levels": {
+      "low": 56657.3375,
+      "high": 61061.2125,
+      "dist_atr": 1.1806
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": null,
+   "trade_rejected": null
+  },
+  {
+   "symbol": "ETH",
+   "crypto": true,
+   "price": 1547.23,
+   "title": "ETH 1,548 retests the broken wedge under 1,576-1,636",
+   "follow_up": false,
+   "bias": "SHORT BIAS",
+   "daily_patterns": [
+    {
+     "id": "ETH-D1",
+     "name": "Rising wedge",
+     "bias": "bear",
+     "status": "breakdown",
+     "quality": 0.78,
+     "summary": "Rising wedge over 20 bars (3+2 touches); upper line now 1,695, lower 1,614; breakdown; measured target 1,282",
+     "levels": {
+      "upper": 1695.1517,
+      "lower": 1614.2333,
+      "height": 332.1775
+     },
+     "target": 1282.0558,
+     "invalidation": 1695.1517
+    },
+    {
+     "id": "ETH-D4",
+     "name": "Price inside zone",
+     "bias": "neutral",
+     "status": "testing",
+     "quality": 0.72,
+     "summary": "Price inside zone 1,524\u20131,552, 2 touches, 0.0 ATR away",
+     "levels": {
+      "low": 1523.9164,
+      "high": 1551.7636,
+      "dist_atr": 0.0
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "ETH-D5",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 1.0,
+     "summary": "Resistance zone 1,576\u20131,636, 4 touches, 0.3 ATR away",
+     "levels": {
+      "low": 1575.7764,
+      "high": 1636.3236,
+      "dist_atr": 0.3458
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "weekly_patterns": [
+    {
+     "id": "ETH-W1",
+     "name": "Support",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.68,
+     "summary": "Support zone 1,207\u20131,283, 1 touches, 1.0 ATR away",
+     "levels": {
+      "low": 1207.0934,
+      "high": 1283.4266,
+      "dist_atr": 1.0368
+     },
+     "target": null,
+     "invalidation": null
+    },
+    {
+     "id": "ETH-W2",
+     "name": "Resistance",
+     "bias": "neutral",
+     "status": "holding",
+     "quality": 0.65,
+     "summary": "Resistance zone 2,348\u20132,505, 2 touches, 3.1 ATR away",
+     "levels": {
+      "low": 2348.0634,
+      "high": 2504.6666,
+      "dist_atr": 3.1474
+     },
+     "target": null,
+     "invalidation": null
+    }
+   ],
+   "trade": {
+    "direction": "short",
+    "entry": 1540.0,
+    "stop": 1696.0,
+    "target": 1282.0,
+    "rr": 1.65
+   },
+   "trade_rejected": null
+  }
+ ],
+ "analyst": "claude",
+ "analyst_usage": {
+  "input_tokens": 51919,
+  "output_tokens": 10983,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.2137,
+  "model": "claude-sonnet-5-5"
+ },
+ "created_at": "2026-12-29T12:22:44.919939+00:00",
+ "shortlist": [
+  {
+   "symbol": "SPY",
+   "score": 1.34,
+   "reasons": [
+    "Lower highs (active)"
+   ]
+  },
+  {
+   "symbol": "QQQ",
+   "score": 1.78,
+   "reasons": [
+    "Double top (forming)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "USAR",
+   "score": 5.13,
+   "reasons": [
+    "volume 4.3x 20-day avg",
+    "Lower highs (active)"
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "score": 1.96,
+   "reasons": [
+    "Rising wedge (forming)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "MU",
+   "score": 2.41,
+   "reasons": [
+    "Bear flag (breakdown)",
+    "at resistance"
+   ]
+  },
+  {
+   "symbol": "ANT",
+   "score": 0.21,
+   "reasons": []
+  },
+  {
+   "symbol": "SMCI",
+   "score": 2.76,
+   "reasons": [
+    "Double bottom (confirmed)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "HD",
+   "score": 2.53,
+   "reasons": [
+    "Double top (confirmed)",
+    "at support"
+   ]
+  },
+  {
+   "symbol": "HOOD",
+   "score": 2.51,
+   "reasons": [
+    "Range (forming)",
+    "at resistance"
+   ]
+  },
+  {
+   "symbol": "MSTR",
+   "score": 1.99,
+   "reasons": [
+    "Lower highs (active)"
+   ]
+  },
+  {
+   "symbol": "GM",
+   "score": 2.37,
+   "reasons": [
+    "Ascending triangle (breakout)"
+   ]
+  },
+  {
+   "symbol": "ETH",
+   "score": 2.45,
+   "reasons": [
+    "Rising wedge (breakdown)",
+    "at price inside zone"
+   ]
+  },
+  {
+   "symbol": "BTC",
+   "score": 1.28,
+   "reasons": [
+    "Double top (forming)"
+   ]
+  }
+ ],
+ "target": "stories",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-01.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-02.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-03.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-04.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-05.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-06.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-07.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-08.jpg",
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-29-morning/story-09.jpg"
+ ],
+ "status": "pending",
+ "issue": 61
+}
