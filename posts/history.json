@@ -1210,5 +1210,87 @@
    "target": 1282.0,
    "rr": 1.65
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 736.27,
+  "title": "SPY 736.27 stalls under the 741.32 neckline",
+  "trade": null
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 674.719970703125,
+  "title": "QQQ 678.10 tests the 684.07 rising wedge top",
+  "trade": null
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "PANW",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 507.7099914550781,
+  "title": "PANW 523.94 clears the 516.83 zone top on a new high",
+  "trade": {
+   "direction": "long",
+   "entry": 524.0,
+   "stop": 497.0,
+   "target": 563.38,
+   "rr": 1.46
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "MU",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 712.3499755859375,
+  "title": "MU 719.20 pinned under the 751.95-782.86 double-top zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "CRWD",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 263.1300048828125,
+  "title": "CRWD 271.60 presses the 270.38-280.28 double-top zone",
+  "trade": null
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 48597.11,
+  "title": "BTC 48,608 sits on the channel floor under 50,296",
+  "trade": null
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "SHORT BIAS",
+  "price": 1573.07,
+  "title": "ETH 1,573.50 stalls at 1,576-1,636 under a rising wedge",
+  "trade": {
+   "direction": "short",
+   "entry": 1520.0,
+   "stop": 1712.0,
+   "target": 1268.0,
+   "rr": 1.31
+  }
  }
 ]
