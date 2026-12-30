@@ -1,0 +1,153 @@
+{
+ "slot": "2026-12-30-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": null,
+ "post_at": "2026-12-30T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "I check 2 charts every morning to see who leads",
+ "caption": "I check 2 charts every morning to see who leads. Step 1, the QQQ to SPY ratio. Step 2, each chart against its level. Step 3, the verdict. Today QQQ leads the 1 month bounce, but SPY still leads the longer view. Watch QQQ at 684 and 671. Save this for the open. Does QQQ close above 684 or under 671 this week?\n\nNot financial advice.\n\n#QQQ #SPY #stockmarket #technicalanalysis #daytrading",
+ "script": {
+  "hook": "I check 2 charts every morning to see who leads",
+  "scenes": [
+   {
+    "say": "I check 2 charts every morning to see who leads. Step one is the ratio of QQQ to SPY. It is up 2.5% in one month, but down 5.1% over 3 and 7.1% over 6.",
+    "title": "Step 1: the QQQ/SPY ratio",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "QQQ divided by SPY",
+    "card_lines": [
+     "+ 1 month: ratio +2.5%",
+     "- 3 months: ratio -5.1%",
+     "- 6 months: ratio -7.1%"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "Step two, each chart against its level. QQQ is near 678, just under its 20 day high of 683. The 50 day at 671 is its floor.",
+    "title": "Step 2: QQQ vs its level",
+    "visual": "chart",
+    "symbol": "QQQ",
+    "bars": 120,
+    "sma": [
+     50,
+     200
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 683.49,
+      "up": true,
+      "extend": false,
+      "label": "20-day high 683",
+      "kind": "resistance"
+     },
+     {
+      "type": "sma",
+      "n": 50,
+      "up": true,
+      "extend": false,
+      "label": "",
+      "kind": "level"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "SPY is at 736, stuck under its 50 and 200 day lines near 737. Its level is 741.",
+    "title": "Step 2: SPY vs its level",
+    "visual": "chart",
+    "symbol": "SPY",
+    "bars": 120,
+    "sma": [
+     50,
+     200
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 741.32,
+      "up": true,
+      "extend": false,
+      "label": "Level 741",
+      "kind": "resistance"
+     },
+     {
+      "type": "sma",
+      "n": 200,
+      "up": true,
+      "extend": false,
+      "label": "",
+      "kind": "level"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Step three, the verdict. QQQ leads the bounce, SPY the long view. Above 684, QQQ confirms. Under 671, SPY takes it back. Same check tomorrow.",
+    "title": "Step 3: the verdict",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Who leads today",
+    "card_lines": [
+     "+ QQQ leads the 1 month bounce",
+     "- SPY still leads 3 and 6 months",
+     "> QQQ close above 684 confirms",
+     "- QQQ close under 671 flips it"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "I check 2 charts every morning to see who leads. Step 1, the QQQ to SPY ratio. Step 2, each chart against its level. Step 3, the verdict. Today QQQ leads the 1 month bounce, but SPY still leads the longer view. Watch QQQ at 684 and 671. Save this for the open. Does QQQ close above 684 or under 671 this week?",
+  "hashtags": [
+   "QQQ",
+   "SPY",
+   "stockmarket",
+   "technicalanalysis",
+   "daytrading"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-30-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-30-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-30-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 54.7,
+  "scenes": 4,
+  "words": 105,
+  "mb": 4.3
+ },
+ "symbols": [
+  "QQQ",
+  "SPY"
+ ],
+ "usage": {
+  "input_tokens": 32629,
+  "output_tokens": 3696,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.1022
+ },
+ "created_at": "2026-12-30T12:24:31.331672+00:00",
+ "status": "pending",
+ "issue": 64
+}
