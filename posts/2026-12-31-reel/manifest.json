@@ -1,0 +1,153 @@
+{
+ "slot": "2026-12-31-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": "Scorecard of the week: 2026 in numbers, plus the January watchlist",
+ "post_at": "2026-12-31T08:00:00-05:00",
+ "trading_day": true,
+ "hook": "2026 in 40 seconds, and my watchlist for January",
+ "caption": "2026 in 40 seconds, and my watchlist for January. Stocks rose, crypto fell hard, and the shortlist split wide. My four levels: SPY 741, PLTR 216, BB 14.67, BTC 51,000. Watch how price behaves at each one. Save this for the first trading day of 2027. Follow for the January levels. Which ends January higher, stocks or Bitcoin?\n\nNot financial advice.\n\n#stockmarket #SPY #watchlist #technicalanalysis #trading",
+ "script": {
+  "hook": "2026 in 40 seconds, and my watchlist for January",
+  "scenes": [
+   {
+    "say": "2026 in 40 seconds, and my watchlist for January. Stocks gained. SPY rose 7%, QQQ 9%. Crypto bled. Bitcoin fell 42%, Ethereum 45%.",
+    "title": "The year in numbers",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "2026 index and crypto",
+    "card_lines": [
+     "+ SPY +7.0%",
+     "+ QQQ +9.0%",
+     "- BTC -41.8%",
+     "- ETH -44.9%"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "The shortlist split wide. BlackBerry gained 282%. Palantir, 20%. Strategy lost 59%. Nvidia, 27%.",
+    "title": "Winners and losers",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Shortlist, 2026 change",
+    "card_lines": [
+     "+ BB +281.5%",
+     "+ PLTR +19.8%",
+     "- MSTR -58.9%",
+     "- NVDA -26.7%"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "Now January. First, SPY. It sits at 729. The line is 741, the double top high. Below 688, the range breaks down. I stay neutral in between.",
+    "title": "SPY: the January line",
+    "visual": "chart",
+    "symbol": "SPY",
+    "bars": 120,
+    "sma": [
+     50,
+     200
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 741.32,
+      "up": true,
+      "extend": false,
+      "label": "741 double top",
+      "kind": "resistance"
+     },
+     {
+      "type": "level",
+      "price": 687.76,
+      "up": true,
+      "extend": false,
+      "label": "688 neckline",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Three more names. Palantir, 216, its record high. BlackBerry, 14.67, stretched with RSI near 79. Bitcoin, 51,000, a double top high.",
+    "title": "3 more for January",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "One level each",
+    "card_lines": [
+     "> PLTR 216 record high",
+     "> BB 14.67 new high",
+     "> BTC 51,000 double top"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "That is one level per name. I will post the January levels here every morning. Follow, so you get them before the bell.",
+    "title": "Follow for January",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "January plan",
+    "card_lines": [
+     "> SPY 741 up, 688 down",
+     "> One stock, one level",
+     "> Every morning, 8 AM"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "2026 in 40 seconds, and my watchlist for January. Stocks rose, crypto fell hard, and the shortlist split wide. My four levels: SPY 741, PLTR 216, BB 14.67, BTC 51,000. Watch how price behaves at each one. Save this for the first trading day of 2027. Follow for the January levels. Which ends January higher, stocks or Bitcoin?",
+  "hashtags": [
+   "stockmarket",
+   "SPY",
+   "watchlist",
+   "technicalanalysis",
+   "trading"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-31-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-31-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2026-12-31-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 63.5,
+  "scenes": 5,
+  "words": 108,
+  "mb": 4.5
+ },
+ "symbols": [
+  "SPY"
+ ],
+ "usage": {
+  "input_tokens": 32943,
+  "output_tokens": 3216,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.098
+ },
+ "created_at": "2026-12-31T12:25:43.475406+00:00",
+ "status": "pending",
+ "issue": 66
+}
