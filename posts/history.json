@@ -1292,5 +1292,99 @@
    "target": 1268.0,
    "rr": 1.31
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "SPY",
+  "crypto": false,
+  "bias": "WATCH",
+  "price": 729.61,
+  "title": "SPY 729.61 stalls under 738.84-742.95 inside the range",
+  "trade": null
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "QQQ",
+  "crypto": false,
+  "bias": "SHORT BIAS",
+  "price": 669.6300048828125,
+  "title": "QQQ 666.01 under 673.30-685.66 in a rising wedge",
+  "trade": {
+   "direction": "short",
+   "entry": 643.5,
+   "stop": 686.0,
+   "target": 563.92,
+   "rr": 1.87
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "BB",
+  "crypto": false,
+  "bias": "COUNTER-TREND SHORT",
+  "price": 14.460000038146973,
+  "title": "BB 14.50 stalls at 14.56-14.78 after a 12% spike",
+  "trade": {
+   "direction": "short",
+   "entry": 14.4,
+   "stop": 15.2,
+   "target": 11.58,
+   "rr": 3.53
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "PLTR",
+  "crypto": false,
+  "bias": "LONG BIAS",
+  "price": 212.92,
+  "title": "PLTR 213.16 presses 215.07-217.31 at record highs",
+  "trade": {
+   "direction": "long",
+   "entry": 217.6,
+   "stop": 208.5,
+   "target": 235.0,
+   "rr": 1.91
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "CRM",
+  "crypto": false,
+  "bias": "COUNTER-TREND LONG",
+  "price": 152.9499969482422,
+  "title": "CRM 153.37 holds 151.80-154.45 after a wedge breakout",
+  "trade": {
+   "direction": "long",
+   "entry": 154.5,
+   "stop": 140.5,
+   "target": 180.64,
+   "rr": 1.87
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "BTC",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 50885.39,
+  "title": "BTC 50,887 tests 50,292-51,363 after triangle breakout",
+  "trade": null
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31-morning",
+  "symbol": "ETH",
+  "crypto": true,
+  "bias": "WATCH",
+  "price": 1633.86,
+  "title": "ETH 1,634 pushes the top of the 1,576-1,636 zone",
+  "trade": null
  }
 ]
