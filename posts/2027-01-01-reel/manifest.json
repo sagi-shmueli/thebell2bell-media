@@ -1,0 +1,141 @@
+{
+ "slot": "2027-01-01-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": "Pattern of the week. Market closed (New Year). The ascending triangle viewers picked on Dec 25.",
+ "post_at": "2027-01-01T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "I wait for 1 close before I trust this triangle",
+ "caption": "I wait for 1 close before I trust this triangle. You picked the ascending triangle, so here it is on Bitcoin: flat top near 50,500, rising lows, and one trigger. A daily close above the top. Under 45,900, it is dead. Save this for Monday. Close above 50,500 or rejected again this week?\n\nNot financial advice.\n\n#bitcoin #chartpatterns #technicalanalysis #trading #ascendingtriangle",
+ "script": {
+  "hook": "I wait for 1 close before I trust this triangle",
+  "scenes": [
+   {
+    "say": "I wait for 1 close before I trust this triangle. You picked the ascending triangle on Dec 25. Here it is on Bitcoin, the cleanest one I have. Stocks are closed today, but crypto trades.",
+    "title": "Ascending triangle: BTC",
+    "visual": "chart",
+    "symbol": "BTC",
+    "bars": 120,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "The flat top sits near 50,500. Price keeps getting rejected there.",
+    "title": "The flat top",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 50471.0,
+      "up": true,
+      "extend": false,
+      "label": "Flat top 50,471",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Below it, the lows keep rising. The rising line is near 45,900. Buyers step in earlier each time. It is not textbook, but it is the closest.",
+    "title": "The rising lows",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 45933.0,
+      "up": true,
+      "extend": false,
+      "label": "Rising low 45,933",
+      "kind": "support"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "The trigger is one daily close above 50,500. A wick does not count. Under 45,900, the pattern is dead.",
+    "title": "The only trigger",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Triangle rules",
+    "card_lines": [
+     "> Need a daily close over 50,500",
+     "+ Close above: pattern confirmed",
+     "- Close under 45,900: pattern dead"
+    ],
+    "grid_symbols": []
+   },
+   {
+    "say": "On Monday, I watch that close. Until then, I have no lean. Follow for the level.",
+    "title": "What I watch Monday",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "Monday's checklist",
+    "card_lines": [
+     "> Daily close vs 50,500",
+     "> Hold above 45,900",
+     "- A wick alone means nothing"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "I wait for 1 close before I trust this triangle. You picked the ascending triangle, so here it is on Bitcoin: flat top near 50,500, rising lows, and one trigger. A daily close above the top. Under 45,900, it is dead. Save this for Monday. Close above 50,500 or rejected again this week?",
+  "hashtags": [
+   "bitcoin",
+   "chartpatterns",
+   "technicalanalysis",
+   "trading",
+   "ascendingtriangle"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-01-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-01-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-01-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 47.4,
+  "scenes": 5,
+  "words": 108,
+  "mb": 3.6
+ },
+ "symbols": [
+  "BTC"
+ ],
+ "usage": {
+  "input_tokens": 31645,
+  "output_tokens": 2568,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.089
+ },
+ "created_at": "2027-01-01T12:22:55.762407+00:00",
+ "status": "pending",
+ "issue": 67
+}
