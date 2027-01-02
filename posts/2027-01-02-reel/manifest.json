@@ -1,0 +1,150 @@
+{
+ "slot": "2027-01-02-reel",
+ "session": "reel",
+ "kind": "market",
+ "note": "How-to of the week: breakout checklist. Saturday, market closed.",
+ "post_at": "2027-01-02T08:00:00-05:00",
+ "trading_day": false,
+ "hook": "My 3 checks before I trust a breakout",
+ "caption": "My 3 checks before I trust a breakout. FCX passed two: a daily close above 51.99 and about 3.5 times normal volume. The retest is still missing. Watch whether old resistance holds as support, and whether price stays above 47.76. Save this for the open. Does FCX retest 51.99 first, or run without looking back?\n\nNot financial advice.\n\n#breakout #technicalanalysis #stocks #FCX #tradingtips",
+ "script": {
+  "hook": "My 3 checks before I trust a breakout",
+  "scenes": [
+   {
+    "say": "Here are my 3 checks before I trust a breakout. Markets are closed, so I'll use a real one. Freeport, ticker FCX.",
+    "title": "FCX: a real breakout",
+    "visual": "chart",
+    "symbol": "FCX",
+    "bars": 120,
+    "sma": [
+     50
+    ],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 51.99,
+      "up": true,
+      "extend": false,
+      "label": "Old high 51.99",
+      "kind": "resistance"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Check one. A daily close beyond the level, not just a wick. FCX closed at 56.30. The old high was 51.99.",
+    "title": "1. A daily close beyond",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "marker",
+      "price": 56.3,
+      "x": -1,
+      "up": true,
+      "extend": false,
+      "label": "Close 56.30",
+      "kind": "target"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Check two. Volume on the break. It was about 3.5 times normal. Real buyers showed up.",
+    "title": "2. Volume on the break",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "Check three. The retest. Old resistance should hold as support. FCX has not retested 51.99 yet, so I wait. A close under 47.76 kills the idea.",
+    "title": "3. The retest",
+    "visual": "same",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [
+     {
+      "type": "level",
+      "price": 47.76,
+      "up": true,
+      "extend": false,
+      "label": "Fails below 47.76",
+      "kind": "stop"
+     }
+    ],
+    "draw": [],
+    "card_title": "",
+    "card_lines": [],
+    "grid_symbols": []
+   },
+   {
+    "say": "That's 2 of 3 so far. Save this checklist. Follow for the weekly levels.",
+    "title": "Save this checklist",
+    "visual": "card",
+    "bars": 90,
+    "sma": [],
+    "rsi": false,
+    "overlays": [],
+    "draw": [],
+    "card_title": "My 3 breakout checks",
+    "card_lines": [
+     "> 1. Daily close beyond the level",
+     "> 2. Volume well above normal",
+     "> 3. Retest holds as support",
+     "+ FCX so far: 2 of 3"
+    ],
+    "grid_symbols": []
+   }
+  ],
+  "caption": "My 3 checks before I trust a breakout. FCX passed two: a daily close above 51.99 and about 3.5 times normal volume. The retest is still missing. Watch whether old resistance holds as support, and whether price stays above 47.76. Save this for the open. Does FCX retest 51.99 first, or run without looking back?",
+  "hashtags": [
+   "breakout",
+   "technicalanalysis",
+   "stocks",
+   "FCX",
+   "tradingtips"
+  ]
+ },
+ "source": "claude",
+ "video_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-02-reel/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-02-reel/cover.jpg",
+ "image_urls": [
+  "https://raw.githubusercontent.com/sagi-shmueli/thebell2bell-media/main/posts/2027-01-02-reel/cover.jpg"
+ ],
+ "info": {
+  "seconds": 45.2,
+  "scenes": 5,
+  "words": 99,
+  "mb": 3.9
+ },
+ "symbols": [
+  "FCX"
+ ],
+ "usage": {
+  "input_tokens": 31656,
+  "output_tokens": 2454,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "web_searches": 0,
+  "cost_usd": 0.0879
+ },
+ "created_at": "2027-01-02T12:23:19.651315+00:00",
+ "status": "pending",
+ "issue": 68
+}
